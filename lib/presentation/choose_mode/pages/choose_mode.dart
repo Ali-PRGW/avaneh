@@ -3,7 +3,7 @@ import 'dart:ui';
 import 'package:avaneh/common/widgets/button/basic_app_button.dart';
 import 'package:avaneh/core/configs/assets/app_images.dart';
 import 'package:avaneh/core/configs/assets/app_vectors.dart';
-import 'package:avaneh/core/theme/app_colors.dart';
+import 'package:avaneh/presentation/auth/pages/signup_or_signin.dart';
 import 'package:avaneh/presentation/choose_mode/bloc/theme_cubit.dart';
 import 'package:avaneh/presentation/intro/pages/get_started.dart';
 import 'package:flutter/material.dart';
@@ -104,7 +104,7 @@ class ChooseModePage extends StatelessWidget {
                     Navigator.push(
                       context,
                       MaterialPageRoute(
-                        builder: (BuildContext context) => GetStartedPage(),
+                        builder: (BuildContext context) => SignupOrSigninPage(),
                       ),
                     );
                   },
