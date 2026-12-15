@@ -8,13 +8,16 @@ class ThemeCubit extends HydratedCubit<ThemeMode> {
 
   @override
   ThemeMode? fromJson(Map<String, dynamic> json) {
-    // TODO: implement fromJson
-    throw UnimplementedError();
+    final name = json['mode'] as String?;
+    if (name == null) return null;
+    return ThemeMode.values.firstWhere(
+      (e) => e.name == name,
+      orElse: () => ThemeMode.system,
+    );
   }
 
   @override
   Map<String, dynamic>? toJson(ThemeMode state) {
-    // TODO: implement toJson
-    throw UnimplementedError();
+    return {'mode': state.name};
   }
 }
