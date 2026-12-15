@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "85676621070",
+    "project_id": "avaneh-app-01",
+    "storage_bucket": "avaneh-app-01.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:85676621070:android:5326dc92dfab99ee4fab5f",
+        "android_client_info": {
+          "package_name": "com.example.avaneh"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCeDy1IW9AjbXA-L8EsE6v2fzSiOARH7TA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
