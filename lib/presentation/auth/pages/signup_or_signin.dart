@@ -4,6 +4,7 @@ import 'package:avaneh/common/widgets/button/basic_app_button.dart';
 import 'package:avaneh/core/configs/assets/app_images.dart';
 import 'package:avaneh/core/configs/assets/app_vectors.dart';
 import 'package:avaneh/core/theme/app_colors.dart';
+import 'package:avaneh/presentation/auth/pages/signin.dart';
 import 'package:avaneh/presentation/auth/pages/signup.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_svg/flutter_svg.dart';
@@ -60,7 +61,12 @@ class SignupOrSigninPage extends StatelessWidget {
                         flex: 1,
                         child: BasicAppButton(
                           onPressed: () {
-                            Navigator.push(context, MaterialPageRoute(builder: (BuildContext context)=> signupPage()));
+                            Navigator.push(
+                              context,
+                              MaterialPageRoute(
+                                builder: (BuildContext context) => SignupPage(),
+                              ),
+                            );
                           },
                           title: 'Register',
                         ),
@@ -69,7 +75,14 @@ class SignupOrSigninPage extends StatelessWidget {
                       Expanded(
                         flex: 1,
                         child: TextButton(
-                          onPressed: () {},
+                          onPressed: () {
+                            Navigator.push(
+                              context,
+                              MaterialPageRoute(
+                                builder: (BuildContext context) => SigninPage(),
+                              ),
+                            );
+                          },
                           child: Text(
                             'Sign in',
                             style: TextStyle(
