@@ -2,6 +2,7 @@ import 'package:avaneh/core/theme/app_theme.dart';
 import 'package:avaneh/firebase_options.dart';
 import 'package:avaneh/presentation/choose_mode/bloc/theme_cubit.dart';
 import 'package:avaneh/presentation/splash/pages/splash.dart';
+import 'package:avaneh/service_locator.dart';
 import 'package:firebase_core/firebase_core.dart';
 import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
@@ -17,6 +18,7 @@ Future<void> main() async {
         : HydratedStorageDirectory((await getTemporaryDirectory()).path),
   );
   await Firebase.initializeApp(options: DefaultFirebaseOptions.currentPlatform);
+  await initializeDependencies();
   runApp(const MyApp());
 }
 
